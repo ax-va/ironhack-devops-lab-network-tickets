@@ -418,3 +418,14 @@ PASS  tickets.md is filled in, not just the template (>= 200 words)
 
 ALL CHECKS PASSED (10/10)
 ```
+
+### Teardown
+
+```console
+$ sudo ./teardown.sh
+Lab environment removed.
+```
+
+```console
+$ sudo diff -u /etc/hosts.before-lab5 /etc/hosts
+```
